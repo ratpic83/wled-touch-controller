@@ -1,0 +1,12 @@
+{
+  "wifi": {
+    "ssid": "azazel",
+    "password": "fritzipupa"
+  },
+  "devices": [],
+  "settings": {
+    "theme": "dark",
+    "brightness": 128,
+    "sleep_timeout": 60
+  }
+}
